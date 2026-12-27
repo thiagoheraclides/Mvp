@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Br.Com.Merlot.Application/Br.Com.Merlot.Application.csproj" />
+  <Project Path="Br.Com.Merlot.Domain/Br.Com.Merlot.Domain.csproj" />
+  <Project Path="Br.Com.Merlot.Infrastructure/Br.Com.Merlot.Infrastructure.csproj" />
+</Solution>

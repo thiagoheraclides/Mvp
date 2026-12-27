@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Br.Com.Merlot.Application\Br.Com.Merlot.Application.csproj" />
+    <ProjectReference Include="..\Br.Com.Merlot.Domain\Br.Com.Merlot.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
